@@ -9,9 +9,10 @@ Unity 3D 小遊戲：**接蘋果、閃炸彈**。用滑鼠（或觸控）控制�
 
 | 遊戲中（蘋果、炸彈與落點標記） | 結算畫面（接滿 3 顆炸彈出局） |
 |---|---|
-| ![gameplay](Screenshots/gameplay.png) | ![gameover](Screenshots/gameover.png) |
+| <img width="813" height="458" alt="image" src="https://github.com/user-attachments/assets/9b4d08f9-c641-4046-a239-3aa3673c2b38" />
+ | <img width="813" height="458" alt="image" src="https://github.com/user-attachments/assets/0bf08334-53fc-4ead-b5ed-7837c0bd7894" />
+ |
 
-（截圖存放在專案根目錄的 `Screenshots/` 資料夾；遊戲執行中按 **F9** 即可截圖，由 `ScreenshotTool.cs` 負責。）
 
 ## 2. 操作方式
 
